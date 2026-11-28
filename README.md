@@ -31,7 +31,7 @@
 
 </details>
 
-**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.1k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 in review</sub>
+**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.2k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 in review</sub>
 <details><summary>1 pull request</summary>
 
 - [OWASP LLM10 cost amplification scenario with a token usage scorer](https://github.com/microsoft/PyRIT/pull/4682) — in review
@@ -62,7 +62,7 @@
 
 **ImmigrationVoice** <sub>nonprofit · volunteer</sub> — Congress API integration and legislator data model. <sub>8 merged</sub>
 
-<sub>Updated automatically · Nov 27, 2026</sub>
+<sub>Updated automatically · Nov 28, 2026</sub>
 <!-- OSS:END -->
 
 ## 💼 Experience <sub>· 15+ years</sub>
