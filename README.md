@@ -16,7 +16,7 @@
 ## 🧩 Open Source
 
 <!-- OSS:START -->
-**[MLflow](https://github.com/mlflow/mlflow)** <sub>29k★</sub> — evaluation examples: measuring consistency across repeated runs. <sub>2 merged</sub>
+**[MLflow](https://github.com/mlflow/mlflow)** <sub>29.1k★</sub> — evaluation examples: measuring consistency across repeated runs. <sub>2 merged</sub>
 <details><summary>2 pull requests</summary>
 
 - [Log a per-scorer error count in \`mlflow.genai.evaluate()\` run metrics](https://github.com/mlflow/mlflow/pull/27504) — merged Nov 2026
@@ -31,20 +31,20 @@
 
 </details>
 
-**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.2k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 in review</sub>
+**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.3k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 in review</sub>
 <details><summary>1 pull request</summary>
 
 - [OWASP LLM10 cost amplification scenario with a token usage scorer](https://github.com/microsoft/PyRIT/pull/4682) — in review
 
 </details>
 
-**[TruLens](https://github.com/truera/trulens)** <sub>3.7k★</sub> — LLM eval metrics; test-suite reliability. <sub>1 merged · 5 in review</sub>
+**[TruLens](https://github.com/truera/trulens)** <sub>3.7k★</sub> — LLM eval metrics; test-suite reliability. <sub>2 merged · 4 in review</sub>
 <details><summary>6 pull requests</summary>
 
+- [skip messages without text in conversation transcripts](https://github.com/truera/trulens/pull/3055) — merged Dec 2026
 - [seed the groundtruth tests with a local generator](https://github.com/truera/trulens/pull/3100) — in review
 - [show the required collect_list argument for on_context()](https://github.com/truera/trulens/pull/3099) — in review
 - [skip \*args, \*\*kwargs and optional settings in on_default](https://github.com/truera/trulens/pull/3068) — in review
-- [skip messages without text in conversation transcripts](https://github.com/truera/trulens/pull/3055) — in review
 - [repair broken notebook symlinks and guard against new ones](https://github.com/truera/trulens/pull/3007) — merged Oct 2026
 - [add escalation correctness metric](https://github.com/truera/trulens/pull/2988) — in review
 
@@ -62,7 +62,7 @@
 
 **ImmigrationVoice** <sub>nonprofit · volunteer</sub> — Congress API integration and legislator data model. <sub>8 merged</sub>
 
-<sub>Updated automatically · Dec 2, 2026</sub>
+<sub>Updated automatically · Dec 3, 2026</sub>
 <!-- OSS:END -->
 
 ## 💼 Experience <sub>· 15+ years</sub>
