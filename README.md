@@ -38,6 +38,15 @@
 
 </details>
 
+**[awesome-opensource-ai](https://github.com/tonyzedginidze/awesome-opensource-ai)** <sub>5.1k★</sub> — Curated list of the best truly open-source AI projects, models, tools, and infrastructure. <sub>3 merged</sub>
+<details><summary>3 pull requests</summary>
+
+- [Add Spectrum to Agent & Voice Infrastructure](https://github.com/tonyzedginidze/awesome-opensource-ai/pull/857) — merged Oct 2026
+- [Add CocoIndex to RAG Frameworks & Advanced Retrieval Tools](https://github.com/tonyzedginidze/awesome-opensource-ai/pull/856) — merged Oct 2026
+- [Add cocoindex-code to Agent Context, Memory & Knowledge](https://github.com/tonyzedginidze/awesome-opensource-ai/pull/855) — merged Oct 2026
+
+</details>
+
 **[TruLens](https://github.com/truera/trulens)** <sub>3.7k★</sub> — LLM eval metrics; test-suite reliability. <sub>2 merged · 4 in review</sub>
 <details><summary>6 pull requests</summary>
 
@@ -62,7 +71,7 @@
 
 **ImmigrationVoice** <sub>nonprofit · volunteer</sub> — Congress API integration and legislator data model. <sub>8 merged</sub>
 
-<sub>Updated automatically · Dec 3, 2026</sub>
+<sub>Updated automatically · Dec 4, 2026</sub>
 <!-- OSS:END -->
 
 ## 💼 Experience <sub>· 15+ years</sub>
