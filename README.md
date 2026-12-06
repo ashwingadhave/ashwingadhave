@@ -24,17 +24,17 @@
 
 </details>
 
-**[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** <sub>6.5k★</sub> — Skill that audits and rewrites content to remove AI writing patterns. <sub>1 merged</sub>
+**[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** <sub>6.6k★</sub> — Skill that audits and rewrites content to remove AI writing patterns. <sub>1 merged</sub>
 <details><summary>1 pull request</summary>
 
 - [generate a Vale style from the detector's pattern tables](https://github.com/conorbronsdon/avoid-ai-writing/pull/431) — merged Nov 2026
 
 </details>
 
-**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.3k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 in review</sub>
+**[PyRIT](https://github.com/microsoft/PyRIT)** <sub>5.3k★</sub> — Open-source AI red teaming toolkit from Microsoft. <sub>1 merged</sub>
 <details><summary>1 pull request</summary>
 
-- [OWASP LLM10 cost amplification scenario with a token usage scorer](https://github.com/microsoft/PyRIT/pull/4682) — in review
+- [OWASP LLM10 cost amplification scenario with a token usage scorer](https://github.com/microsoft/PyRIT/pull/4682) — merged Dec 2026
 
 </details>
 
@@ -71,7 +71,7 @@
 
 **ImmigrationVoice** <sub>nonprofit · volunteer</sub> — Congress API integration and legislator data model. <sub>8 merged</sub>
 
-<sub>Updated automatically · Dec 4, 2026</sub>
+<sub>Updated automatically · Dec 6, 2026</sub>
 <!-- OSS:END -->
 
 ## 💼 Experience <sub>· 15+ years</sub>
