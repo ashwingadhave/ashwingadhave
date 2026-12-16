@@ -59,7 +59,7 @@
 
 </details>
 
-**[Salesforce sf-skills](https://github.com/forcedotcom/sf-skills)** <sub>1.6k★</sub> · **[jsforce](https://github.com/jsforce/jsforce)** <sub>1.5k★</sub> — Apex rules for AI coding agents; API typings. <sub>1 merged · 3 in review</sub>
+**[Salesforce sf-skills](https://github.com/forcedotcom/sf-skills)** <sub>1.7k★</sub> · **[jsforce](https://github.com/jsforce/jsforce)** <sub>1.5k★</sub> — Apex rules for AI coding agents; API typings. <sub>1 merged · 3 in review</sub>
 <details><summary>4 pull requests</summary>
 
 - [name the guest create-then-read case for WITH SYSTEM_MODE](https://github.com/forcedotcom/sf-skills/pull/382) — in review
@@ -71,7 +71,7 @@
 
 **ImmigrationVoice** <sub>nonprofit · volunteer</sub> — Congress API integration and legislator data model. <sub>8 merged</sub>
 
-<sub>Updated automatically · Dec 15, 2026</sub>
+<sub>Updated automatically · Dec 16, 2026</sub>
 <!-- OSS:END -->
 
 ## 💼 Experience <sub>· 15+ years</sub>
