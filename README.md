@@ -16,7 +16,7 @@
 ## 🧩 Open Source
 
 <!-- OSS:START -->
-**[MLflow](https://github.com/mlflow/mlflow)** <sub>29.2k★</sub> — evaluation examples: measuring consistency across repeated runs. <sub>2 merged</sub>
+**[MLflow](https://github.com/mlflow/mlflow)** <sub>29.3k★</sub> — evaluation examples: measuring consistency across repeated runs. <sub>2 merged</sub>
 <details><summary>2 pull requests</summary>
 
 - [Log a per-scorer error count in \`mlflow.genai.evaluate()\` run metrics](https://github.com/mlflow/mlflow/pull/27504) — merged Nov 2026
@@ -24,7 +24,7 @@
 
 </details>
 
-**[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** <sub>6.7k★</sub> — Skill that audits and rewrites content to remove AI writing patterns. <sub>1 merged</sub>
+**[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** <sub>6.8k★</sub> — Skill that audits and rewrites content to remove AI writing patterns. <sub>1 merged</sub>
 <details><summary>1 pull request</summary>
 
 - [generate a Vale style from the detector's pattern tables](https://github.com/conorbronsdon/avoid-ai-writing/pull/431) — merged Nov 2026
